@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Registration Form</h2>
+
+<form id="form">
+
+<input type="text" id="name" placeholder="Full Name">
+<small id="nameError"></small>
+
+<input type="number" id="age" placeholder="Age">
+<small id="ageError"></small>
+
+<label>Date of Birth</label>
+<input type="date" id="dob" max="2026-06-28">
+<small id="dobError"></small>
+
+<div class="gender">
+<label><input type="radio" name="gender" value="Male"> Male</label>
+<label><input type="radio" name="gender" value="Female"> Female</label>
+</div>
+
+<small id="genderError"></small>
+
+<select id="addressType">
+<option value="">Select Address Type</option>
+<option>Apartment</option>
+<option>House</option>
+<option>Plot</option>
+<option>Flat</option>
+</select>
+
+<small id="typeError"></small>
+
+<textarea id="address" placeholder="Full Address"></textarea>
+
+<small id="addressError"></small>
+
+<input type="text" id="contact" placeholder="Contact Number">
+
+<small id="contactError"></small>
+
+<input type="email" id="email" placeholder="Email">
+
+<small id="emailError"></small>
+
+<label>Upload ID Proof</label>
+
+<input type="file" id="proof">
+
+<small id="proofError"></small>
+
+<input type="password" id="password" placeholder="Password">
+
+<div id="strength"></div>
+
+<input type="password" id="confirm" placeholder="Confirm Password">
+
+<small id="passError"></small>
+
+<button type="submit">
+Register
+</button>
+
+</form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
